@@ -2,4 +2,4 @@
 
 ---
 
-[wirefram3-2](https://drive.google.com/open?id=14AKAhqYWrGl_R-a3ZTMTQn3DYSRGSx89)
+[Wireframe-2](https://drive.google.com/open?id=14AKAhqYWrGl_R-a3ZTMTQn3DYSRGSx89)
