@@ -12,3 +12,19 @@
   * route to update a user's information
 * Endpoint: `/delete`
   * route to delete a user
+* GET: `/players`
+  * route to get all players information
+* POST: `/players`
+  * route to create a player
+* GET: `/players/:id`
+  * route to get a specific player information by id
+* PUT: `/players/:id`
+  * route to update a specific player by id
+* PATCH: `/players/:id`
+  * route to update a specific player by id
+* DELETE: `/players/:id` 
+  * route to delete a specific player by id
+
+
+
+
