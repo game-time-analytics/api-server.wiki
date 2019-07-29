@@ -3,7 +3,7 @@
 * `MONGODB_URI` - mongodb://localhost:27017/<databasename>
 * `TOKEN_LIFETIME` - 15m
 * `SINGLE_USE_TOKENS` - false
-* `API_URL` - https://trip-n-talk-express-server.herokuapp.com/
+* `API_URL` - https://gta-api-server.herokuapp.com/
 * `GOOGLE_CLIENT_ID` - obtained from google dev console
 * `GOOGLE_CLIENT_SECRET` - obtained from google dev console
 
